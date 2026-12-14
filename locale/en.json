@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Quick Restart for macOS",
+    "description": "Adds a power button beside the session header refresh control that stops running turns, saves the composer draft and relaunches DSH Desktop."
+  }
+}

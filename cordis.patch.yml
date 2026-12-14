@@ -1,0 +1,8 @@
+# dsh-quick-restart-macos — DSH bundle patch
+#
+# Inserts the Host half into the profile's config tree. The Web half is declared by
+# package.json `dsh.client`; the host builds that bundle from the manifest, so it is not
+# listed here. Install the package through DSH's plugin manager or `dsh plugin add`.
+- insert:
+    - id: dsh-quick-restart-macos
+      name: dsh-quick-restart-macos

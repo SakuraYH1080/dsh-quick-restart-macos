@@ -1,0 +1,59 @@
+{
+  "name": "dsh-quick-restart-macos",
+  "version": "1.0.0",
+  "description": "Adds a power button beside the session header refresh control that stops running turns, saves the composer draft and relaunches DSH Desktop on macOS.",
+  "type": "module",
+  "license": "MIT",
+  "author": "SakuraYH1080",
+  "homepage": "https://github.com/SakuraYH1080/dsh-quick-restart-macos#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SakuraYH1080/dsh-quick-restart-macos.git"
+  },
+  "bugs": {
+    "url": "https://github.com/SakuraYH1080/dsh-quick-restart-macos/issues"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "dsh",
+    "deepseek-harness",
+    "restart",
+    "desktop",
+    "macos"
+  ],
+  "icon": "./icon.svg",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "restart.sh",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22",
+    "dsh": "^0.3.0-rc.1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}
